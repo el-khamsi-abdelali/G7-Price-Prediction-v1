@@ -86,20 +86,22 @@ if st.button("Prédire le prix", type="primary"):
     prix = prediction[0] * 100000
 
     # Affichage du résultat
+   
+        # Affichage du résultat
     st.success("Prédiction effectuée avec succès !")
 
     st.subheader("Prix estimé du logement")
-
-st.metric(
-    label="Performance du modèle AI",
-    value="77.70%"
-)
 
     st.metric(
         label="Prix estimé",
         value=f"${prix:,.2f}"
     )
 
+    st.metric(
+        label="R² Score du modèle",
+        value="77.70%"
+    )
+
     st.caption("Estimation basée sur le dataset California Housing.")
     st.caption("Développé par : EL KHAMSI ABDELALI | Projet G7 - 2026")
-    st.caption("Encadré par  :  ayoub aoulalay")
+    st.caption("Encadré par : ayoub aoulalay")
