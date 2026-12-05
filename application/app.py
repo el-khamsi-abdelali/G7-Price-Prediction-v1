@@ -90,10 +90,10 @@ if st.button("Prédire le prix", type="primary"):
 
     st.subheader("Prix estimé du logement")
 
-    st.matric(
-        label="Performance du modèle AI",
-        value="77.70%"
-    )
+st.metric(
+    label="Performance du modèle AI",
+    value="77.70%"
+)
 
     st.metric(
         label="Prix estimé",
